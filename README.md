@@ -22,7 +22,7 @@ C:\xampp\htdocs\yesteg\
 - Copy-paste kode SQL dari file `database.sql` (jika ada) atau dari bagian **SQL Dump** di bawah ini, lalu klik **Go**.
 
 ### 5. Buka Website
-- Akses di browser: `http://localhost/yesteg`
+- Akses di browser: `http://localhost/onlineclothstore`
 - Selesai.
 
 ---
