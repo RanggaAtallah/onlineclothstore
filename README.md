@@ -3,7 +3,7 @@
 ## Cara Menjalankan di Komputer Sendiri
 
 ### 1. Siapkan Folder
-- Copy seluruh folder `yesteg` ke dalam folder `htdocs` XAMPP kamu.
+- Copy seluruh folder `onlineclothstore` ke dalam folder `htdocs` XAMPP kamu.
 C:\xampp\htdocs\yesteg\
 
 ### 2. Nyalakan XAMPP
@@ -13,11 +13,11 @@ C:\xampp\htdocs\yesteg\
 ### 3. Buat Database
 - Buka browser, ketik: `http://localhost/phpmyadmin`
 - Klik **New** (di panel kiri).
-- Beri nama database: `db_yesteg` (tanpa tanda kutip).
+- Beri nama database: `db_clothstore` (tanpa tanda kutip).
 - Klik **Create**.
 
 ### 4. Import Tabel
-- Pilih database `db_yesteg` (klik namanya di panel kiri).
+- Pilih database `db_clothstore` (klik namanya di panel kiri).
 - Klik tab **SQL**.
 - Copy-paste kode SQL dari file `database.sql` (jika ada) atau dari bagian **SQL Dump** di bawah ini, lalu klik **Go**.
 
