@@ -1,0 +1,534 @@
+/* ============================================ 
+   YESTEG - Premium Dark Mode + Light Mode Fix
+   Katalog "Our Collections" + Spesifikasi Detail Produk
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ========== LIGHT MODE (DEFAULT) ========== */
+:root {
+    --bg-primary: #f4f7fc;
+    --bg-secondary: #ffffff;
+    --text-primary: #1e1e2f;
+    --text-secondary: #495057;
+    --navbar-bg: #1e1e2f;                /* navy */
+    --navbar-text: #ffffff;
+    --card-bg: #ffffff;
+    --card-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    --card-hover-shadow: 0 12px 24px rgba(0,0,0,0.08);
+    --btn-primary-bg: #1e1e1e;
+    --btn-primary-text: #ffffff;
+    --border-color: #e9ecef;
+    --footer-bg: #1e1e2f;               /* navy, serasi dengan navbar */
+    --footer-text: #e0e0e0;             /* putih tua */
+    --alert-bg: #ffffff;
+    --table-header-bg: #f8f9fa;
+    --table-border: #e9ecef;
+    --input-bg: #ffffff;
+    --input-border: #e9ecef;
+    --badge-bg: #f0f0f0;
+    --badge-text: #333333;
+    --text-muted: #6c757d;
+    --accent: #1e1e1e;
+    --transition-speed: 0.3s;
+}
+
+/* ========== PREMIUM DARK MODE ========== */
+body.dark-mode {
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #111111;
+    --text-primary: #f5f5f5;
+    --text-secondary: #a0a0a0;
+    --navbar-bg: #000000;
+    --navbar-text: #ffffff;
+    --card-bg: #141414;
+    --card-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    --card-hover-shadow: 0 16px 32px rgba(0,0,0,0.7);
+    --btn-primary-bg: #ffffff;
+    --btn-primary-text: #000000;
+    --border-color: #2a2a2a;
+    --footer-bg: #000000;
+    --footer-text: #888888;
+    --alert-bg: #141414;
+    --table-header-bg: #1a1a1a;
+    --table-border: #2a2a2a;
+    --input-bg: #1a1a1a;
+    --input-border: #333333;
+    --badge-bg: #2a2a2a;
+    --badge-text: #e0e0e0;
+    --text-muted: #888888;
+    --accent: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+}
+
+/* ========== TYPOGRAPHY ========== */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+}
+
+a {
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--text-secondary);
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    padding: 0.8rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--navbar-text) !important;
+}
+
+.navbar .nav-link {
+    color: var(--navbar-text) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    opacity: 0.9;
+    transition: opacity 0.2s ease, background-color 0.2s ease;
+    border-radius: 8px;
+}
+
+.navbar .nav-link:hover {
+    opacity: 1;
+    background-color: rgba(255,255,255,0.06);
+}
+
+.navbar .dropdown-menu {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--card-shadow);
+    border-radius: 12px;
+    padding: 0.5rem 0;
+}
+
+.navbar .dropdown-item {
+    color: var(--text-primary);
+    padding: 0.6rem 1.2rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.navbar .dropdown-item:hover {
+    background-color: var(--border-color);
+}
+
+.btn-outline-light {
+    border: 1px solid rgba(255,255,255,0.25);
+    color: var(--navbar-text);
+    border-radius: 30px;
+    padding: 0.4rem 1.2rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-light:hover {
+    background-color: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.5);
+    color: var(--navbar-text);
+}
+
+.badge.bg-danger {
+    background-color: #d6336c !important;
+    font-size: 0.7rem;
+    padding: 0.35em 0.6em;
+}
+
+/* Toggle Theme Button */
+#themeToggle {
+    border: 1px solid rgba(255,255,255,0.25);
+    color: var(--navbar-text);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: all 0.2s ease;
+}
+
+#themeToggle:hover {
+    background-color: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.5);
+}
+
+/* ========== BUTTONS ========== */
+.btn {
+    border-radius: 30px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    letter-spacing: 0.01em;
+}
+
+.btn-primary {
+    background-color: var(--btn-primary-bg);
+    border: 1px solid var(--btn-primary-bg);
+    color: var(--btn-primary-text);
+}
+
+.btn-primary:hover {
+    filter: brightness(1.15);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+.btn-outline-dark {
+    border: 1.5px solid var(--text-primary);
+    color: var(--text-primary);
+    background: transparent;
+}
+
+.btn-outline-dark:hover {
+    background-color: var(--text-primary);
+    color: var(--bg-secondary);
+}
+
+.btn-outline-secondary {
+    border: 1.5px solid var(--border-color);
+    color: var(--text-secondary);
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.btn-success {
+    background-color: #2ea043;
+    border: 1px solid #2ea043;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #3fb950;
+}
+
+.btn-danger {
+    background-color: #da3633;
+    border: 1px solid #da3633;
+}
+
+.btn-danger:hover {
+    background-color: #f85149;
+}
+
+/* ========== CARDS (KATALOG PRODUK) ========== */
+.card {
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    background-color: var(--card-bg);
+    box-shadow: var(--card-shadow);
+    transition: all var(--transition-speed) ease;
+}
+
+.card:hover {
+    box-shadow: var(--card-hover-shadow);
+    transform: translateY(-6px);
+}
+
+.product-card {
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.product-card .card-img-top {
+    transition: transform 0.6s ease;
+}
+
+.product-card:hover .card-img-top {
+    transform: scale(1.04);
+}
+
+.product-card .card-body {
+    padding: 1.2rem;
+}
+
+/* === TEKS DALAM KATALOG DAN CARD (MENGIKUTI VARIABEL) === */
+.product-card .product-name,
+.product-card .product-price,
+.product-card .product-stock,
+.card-body p,
+.card-body span,
+.card-body h5,
+.card-body h6,
+.sidebar-card p,
+.sidebar-card span,
+.sidebar-card a,
+.review-item p,
+.review-item span,
+.table td,
+.table th,
+.alert,
+.breadcrumb-item a,
+.breadcrumb-item.active,
+.story-card p,
+.value-card p,
+.partner-badge,
+.form-control,
+.form-select,
+.badge {
+    color: var(--text-primary) !important;
+}
+
+.text-muted, .small, .product-stock, .text-secondary {
+    color: var(--text-muted) !important;
+}
+
+/* ========== KATALOG "OUR COLLECTIONS" (JUDUL & AREA) ========== */
+/* Area koleksi di halaman index */
+.container h3.mb-4,
+.container h3.mb-4.fw-bold,
+.our-collections-title {
+    color: var(--text-primary) !important;
+}
+
+/* ========== SPESIFIKASI DI HALAMAN DETAIL PRODUK ========== */
+/* Tabel spesifikasi (bahan, sablon, cutting, ukuran) di detail.php */
+.table.table-sm.table-borderless td,
+.table.table-sm.table-borderless strong,
+.detail-specs td,
+.detail-specs strong,
+.mt-3 h5,
+.mt-3 table td {
+    color: var(--text-primary) !important;
+}
+
+.detail-specs strong {
+    font-weight: 600;
+}
+
+/* ========== CAROUSEL / SLIDER ========== */
+.carousel-item img {
+    height: 520px;
+    object-fit: cover;
+    filter: brightness(0.9);
+}
+
+body.dark-mode .carousel-item img {
+    filter: brightness(0.7);
+}
+
+.carousel-caption {
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(8px);
+    border-radius: 40px;
+    padding: 1.5rem 2.5rem;
+    bottom: 3rem;
+}
+
+/* ========== TABLES ========== */
+.table {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+}
+
+.table thead th {
+    background-color: var(--table-header-bg);
+    border-bottom: 2px solid var(--table-border);
+    font-weight: 600;
+    padding: 1rem;
+}
+
+.table tbody td {
+    padding: 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--table-border);
+}
+
+/* ========== FORMS ========== */
+.form-control, .form-select {
+    border: 1.5px solid var(--input-border);
+    border-radius: 30px;
+    padding: 0.6rem 1.2rem;
+    background-color: var(--input-bg);
+    transition: all 0.2s ease;
+    font-size: 0.95rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--text-primary);
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.05);
+    outline: none;
+}
+
+textarea.form-control {
+    border-radius: 20px;
+}
+
+/* ========== ALERTS ========== */
+.alert {
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 1rem 1.5rem;
+    background-color: var(--alert-bg);
+    box-shadow: var(--card-shadow);
+    font-weight: 500;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background-color: var(--footer-bg) !important;
+    color: var(--footer-text);
+    padding: 2.5rem 0;
+    margin-top: 4rem;
+    border-top: 1px solid var(--border-color);
+}
+
+/* Semua teks di footer (judul, link, teks biasa) jadi putih tua / terang sesuai mode */
+footer h5,
+footer p,
+footer a,
+footer small,
+footer span,
+footer li,
+footer .text-secondary,
+footer .badge {
+    color: var(--footer-text) !important;
+}
+
+footer a:hover {
+    color: #ffffff !important;
+}
+
+/* Badge pembayaran & pengiriman di footer khusus light mode */
+footer .badge.bg-light {
+    background-color: #ffffff !important;
+    color: #1e1e2f !important;
+    border: 1px solid #e9ecef;
+}
+
+/* Di dark mode, badge footer ikut variabel badge global (gelap) */
+body.dark-mode footer .badge.bg-light {
+    background-color: var(--badge-bg) !important;
+    color: var(--badge-text) !important;
+    border: 1px solid var(--border-color);
+}
+
+/* ========== PARTNER SECTION ========== */
+.partner-section {
+    background-color: var(--card-bg);
+    border-radius: 24px;
+    padding: 2rem 1.5rem;
+    box-shadow: var(--card-shadow);
+    margin-bottom: 2rem;
+    border: 1px solid var(--border-color);
+}
+
+.partner-badge {
+    background-color: var(--badge-bg);
+    padding: 0.5rem 1.2rem;
+    border-radius: 40px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+    border: 1px solid var(--border-color);
+    font-size: 0.85rem;
+}
+
+.partner-badge:hover {
+    background-color: var(--text-primary);
+    color: var(--bg-secondary);
+    transform: translateY(-2px);
+}
+
+/* ========== SIDEBAR ========== */
+.sidebar-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 1.2rem;
+    box-shadow: var(--card-shadow);
+    margin-bottom: 1.5rem;
+}
+
+.sidebar-title {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* ========== BREADCRUMB ========== */
+.breadcrumb-item a {
+    color: var(--text-secondary);
+}
+
+.breadcrumb-item.active {
+    font-weight: 500;
+}
+
+/* ========== ABOUT PAGE ========== */
+.about-hero {
+    background: linear-gradient(135deg, var(--navbar-bg) 0%, #1a1a2e 100%);
+}
+
+.story-card {
+    background-color: var(--card-bg);
+}
+
+.story-card p {
+    line-height: 1.8;
+}
+
+.value-card {
+    background-color: var(--card-bg);
+}
+
+.cta-section {
+    background-color: var(--navbar-bg);
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 992px) {
+    .carousel-item img {
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+    .carousel-item img {
+        height: 280px;
+    }
+    .carousel-caption {
+        padding: 0.5rem 1rem;
+        bottom: 1rem;
+    }
+}
